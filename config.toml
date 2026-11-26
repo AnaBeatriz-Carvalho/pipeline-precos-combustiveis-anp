@@ -14,7 +14,7 @@ max_tentativas = 5
 backoff_inicial_segundos = 2.0
 backoff_fator = 2.0
 backoff_maximo_segundos = 60.0
-user_agent = "pipeline-precos-combustiveis-anp/1.0 (portfolio; +https://github.com)"
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 # Guarda contra o gov.br devolver uma pagina de erro com HTTP 200.
 tamanho_minimo_bytes = 1000000
 
